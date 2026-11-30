@@ -1,0 +1,14 @@
+
+.env
+.env.*
+!.env.example
+
+*.log
+fitzone_db.sql
+/backups/
+/storage/uploads/*
+/public/uploads/*
+!/storage/uploads/.htaccess
+!/public/uploads/.htaccess
+!/storage/uploads/.gitkeep
+!/public/uploads/.gitkeep

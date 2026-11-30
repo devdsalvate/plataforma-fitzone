@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 80 80" role="img" aria-label="Fit Zone">
+  <defs><linearGradient id="g" x2="1" y2="1"><stop stop-color="#36a3ff"/><stop offset="1" stop-color="#1756d5"/></linearGradient></defs>
+  <rect width="80" height="80" rx="20" fill="#101b31"/>
+  <rect x="3" y="3" width="74" height="74" rx="18" fill="none" stroke="#448fff" stroke-width="2" opacity=".65"/>
+  <path d="M17 23h26v9H28v9h13v9H28v12H17zm29 0h18v8L52 53h12v9H41v-8l12-22H46z" fill="url(#g)"/>
+</svg>

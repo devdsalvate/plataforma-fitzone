@@ -1,0 +1,7 @@
+Options -Indexes
+<FilesMatch "\.(php|phtml|phar|cgi|pl|sh|html|htm|svg)$">
+    Require all denied
+</FilesMatch>
+RemoveHandler .php .phtml .phar .cgi .pl .sh
+php_flag engine off
+Header always set X-Content-Type-Options nosniff

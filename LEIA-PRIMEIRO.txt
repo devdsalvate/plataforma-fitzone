@@ -1,0 +1,28 @@
+FIT ZONE v6 — PROJETO COMPLETO (não é patch)
+
+O ZIP contém TODO o sistema: código PHP, páginas, estilos, JavaScript, estrutura do banco,
+catálogo de exercícios, scripts de diagnóstico e criação de administrador.
+
+INSTALAÇÃO NOVA (sem dados anteriores):
+1. Extraia a pasta fit-zone diretamente para C:\Turma1\xampp\htdocs\fit-zone
+   (ou C:\xampp\htdocs\fit-zone, conforme seu XAMPP).
+2. Inicie Apache + MySQL.
+3. No phpMyAdmin, importe database/instalacao_completa.sql UMA VEZ.
+4. Copie .env.example para .env na raiz fit-zone, configure conexão MySQL e Groq.
+5. Execute scripts/verificar_instalacao_windows.bat para verificar o ambiente.
+6. Execute scripts/criar_admin_windows.bat para cadastrar o administrador.
+7. Acesse http://localhost/fit-zone/public/
+
+ATUALIZAR INSTALAÇÃO JÁ EXISTENTE:
+1. BACKUP do banco e de toda a pasta, especialmente .env e storage/uploads.
+2. Copie o conteúdo novo do ZIP sobre a pasta do projeto antigo.
+3. Preserve o .env e storage/uploads. Não substitua o banco existente.
+4. Se a versão anterior já tinha plan_offers, importe SOMENTE database/migrate_v6.sql.
+   Se não tinha plan_offers, a migração anterior v3 também será necessária antes desta.
+5. Nunca execute instalacao_completa.sql em banco com alunos.
+
+A aba Minha evolução exige Pro ou Plus, registra frequência semanal, metas e conquistas
+privadas. A exclusão ADM inclui esses dados para contas sem cobranças.
+
+GROQ: nenhuma chave real foi incluída no ZIP. Revogue as chaves expostas anteriormente.
+A integração real com Groq e MySQL deve ser testada no seu XAMPP.
