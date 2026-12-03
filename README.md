@@ -491,13 +491,7 @@ O desenvolvimento do FIT-ZONE contou com a participação de oito integrantes, q
 | **Ana Laura de Souza Paulo** | Responsável pela documentação, contribuição na parte técnica e definição da paleta de cores da plataforma. |
 | **Kaio Vitoratto dos Santos** | Participação na elaboração da apresentação, desenvolvimento da parte técnica e escolha do nome da plataforma. |
 
-### 🤝 Colaboração da Equipe
 
-A construção do FIT-ZONE foi resultado do trabalho conjunto de todos os integrantes. Cada participante contribuiu com suas habilidades e conhecimentos em diferentes etapas, desde a concepção da ideia até o desenvolvimento e a apresentação do sistema.
-
-A divisão das responsabilidades permitiu integrar diferentes áreas, como programação, design, planejamento, documentação e testes, tornando possível a criação de uma plataforma que reúne gerenciamento de academia, inteligência artificial e interação social.
-
-**O resultado é fruto da dedicação, colaboração e participação de toda a equipe FIT-ZONE.**
 
 ## 🏆 15. Considerações Finais
 
