@@ -474,22 +474,30 @@ Durante o desenvolvimento, foram realizadas verificações para avaliar o funcio
 
 ---
 
-## 👥 14. Equipe de Desenvolvimento
+## 👥 14. Equipe de Desenvolvimento e Divisão de Responsabilidades
 
-O FIT-ZONE foi desenvolvido por uma equipe de oito integrantes, reunindo conhecimentos, habilidades e colaboração para a construção de uma solução tecnológica voltada ao universo fitness.
+O desenvolvimento do FIT-ZONE contou com a participação de oito integrantes, que contribuíram em diferentes áreas do projeto, desde o planejamento e a documentação até a programação, modelagem, testes, identidade visual e apresentação.
 
-| Nº | Integrante |
-|:---:|:---|
-| 27 | Pedro Henrique Zandonadi Guerino |
-| 31 | Vitor Braga Vilela Chamek |
-| 22 | Matheus Gabriel Cardoso Favaro |
-| 08 | Gabrielly Menezes Silva |
-| 17 | Leticya Antonio Martins de Oliveira |
-| 04 | Daniel Barbosa Salvate |
-| 01 | Ana Laura de Souza Paulo |
-| 13 | Kaio Vitoratto dos Santos |
+### 📋 Integrantes e suas contribuições
 
----
+| Integrante | Responsabilidades |
+|:---|:---|
+| **Pedro Henrique Zandonadi Guerino** | Auxílio no desenvolvimento do sistema e elaboração de estatísticas para definir quais funcionalidades e recursos deveriam ser implementados. |
+| **Vitor Braga Vilela Chamek** | Participação na escolha do nome FIT-ZONE e auxílio no desenvolvimento do sistema. |
+| **Matheus Gabriel Cardoso Favaro** | Responsável pela modelagem do projeto e realização de testes para verificar o funcionamento do sistema. |
+| **Gabrielly Menezes Silva** | Responsável pela documentação, elaboração da apresentação e desenvolvimento do design visual do projeto. |
+| **Leticya Antonio Martins de Oliveira** | Participação na elaboração da apresentação, desenvolvimento do design e escolha do nome da plataforma. |
+| **Daniel Barbosa Salvate** | Responsável pela programação, desenvolvimento do design e implementação da parte técnica do sistema. |
+| **Ana Laura de Souza Paulo** | Responsável pela documentação, contribuição na parte técnica e definição da paleta de cores da plataforma. |
+| **Kaio Vitoratto dos Santos** | Participação na elaboração da apresentação, desenvolvimento da parte técnica e escolha do nome da plataforma. |
+
+### 🤝 Colaboração da Equipe
+
+A construção do FIT-ZONE foi resultado do trabalho conjunto de todos os integrantes. Cada participante contribuiu com suas habilidades e conhecimentos em diferentes etapas, desde a concepção da ideia até o desenvolvimento e a apresentação do sistema.
+
+A divisão das responsabilidades permitiu integrar diferentes áreas, como programação, design, planejamento, documentação e testes, tornando possível a criação de uma plataforma que reúne gerenciamento de academia, inteligência artificial e interação social.
+
+**O resultado é fruto da dedicação, colaboração e participação de toda a equipe FIT-ZONE.**
 
 ## 🏆 15. Considerações Finais
 
